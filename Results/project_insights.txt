@@ -1,0 +1,19 @@
+Total Users: 2000
+Drivers: 400
+Riders: 1600
+
+Total Trips: 20000
+Completed Trips: 16827
+Cancelled Trips: 2966
+In Progress Trips: 207
+
+Total Revenue: $604,589.92
+
+Top Revenue Driver:
+Driver 10 - $3679.84
+
+Most Active Rider:
+Rider 1288 - 94 Trips
+
+Most Used Payment Method:
+Card - 5700 Trips
